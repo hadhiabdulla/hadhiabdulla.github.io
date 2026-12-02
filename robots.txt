@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://hadhiabdulla.cv/sitemap.xml
