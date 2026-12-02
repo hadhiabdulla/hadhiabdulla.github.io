@@ -73,7 +73,7 @@ placeFigureHotspots();
 
 // Progressive enhancement: content is visible without JavaScript or motion.
 if('IntersectionObserver' in window && !motionPreference.matches){
- const revealTargets=$$('.section-head,.skills-grid>div,.project,.lab-grid,.about-section>div');
+ const revealTargets=$$('.section-head,.skills-grid>div,.project,.lab-grid,.about-section>div,.cred-grid>div,.contact-section');
  const observer=new IntersectionObserver(entries=>entries.forEach(entry=>{if(entry.isIntersecting){entry.target.classList.add('is-revealed');observer.unobserve(entry.target);}}),{threshold:.02,rootMargin:'0px 0px 70px 0px'});
  revealTargets.forEach((el,index)=>{if(el.getBoundingClientRect().top>innerHeight*.7){el.classList.add('reveal-ready');el.style.setProperty('--reveal-delay',(index%2)*70+'ms');observer.observe(el);}});
-  }
+}
