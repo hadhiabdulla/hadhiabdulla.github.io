@@ -59,3 +59,18 @@ html{background:#101313}.section,.site-header,footer{background-color:rgba(16,19
 @media(prefers-reduced-motion:reduce){.reveal-ready{transform:none!important;transition:none!important}}
 
 .orbiting-users{transform-origin:240px 210px;animation:user-orbit 50s linear infinite}.user-glyph{animation:user-counter 50s linear infinite;transform-origin:0 0}@keyframes user-orbit{to{transform:rotate(360deg)}}@keyframes user-counter{to{transform:rotate(-360deg)}}@media(prefers-reduced-motion:reduce){.orbiting-users,.user-glyph{animation:none!important}}
+
+/* Experience, certifications, contact */
+.cred-section{padding-top:100px;padding-bottom:100px}
+.cred-grid{display:grid;grid-template-columns:1fr 1fr;gap:48px;margin-top:40px}
+.cred-grid h3{font:11px var(--mono);letter-spacing:2px;text-transform:uppercase;color:var(--lime);margin:0 0 14px}
+.cred-grid ul{list-style:none;padding:0;margin:0 0 34px}
+.cred-grid li{padding:14px 0;border-top:1px solid var(--rule);display:grid;gap:4px}
+.cred-grid li b{font-weight:600;font-size:16px}
+.cred-grid li span{color:var(--muted);font-size:13px;line-height:1.5}
+.contact-section{padding-top:80px;padding-bottom:110px;border-top:1px solid var(--rule)}
+.contact-section h2{font-size:48px;margin:10px 0 16px}
+.contact-section p{color:var(--muted);max-width:560px;line-height:1.6}
+.contact-section .about-links{display:flex;flex-wrap:wrap;gap:14px;margin-top:26px}
+footer.wrap{flex-wrap:wrap;gap:12px}footer.wrap a{text-decoration:underline;text-underline-offset:3px}
+@media(max-width:760px){.cred-grid{grid-template-columns:1fr;gap:10px}.contact-section h2{font-size:36px}}
